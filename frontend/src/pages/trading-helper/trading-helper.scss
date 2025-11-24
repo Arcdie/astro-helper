@@ -1,0 +1,644 @@
+body {
+  background-color: #d7d7d7;
+}
+
+.As {
+  color: #8313BF;
+}
+
+.Su {
+  color: #CD0008;
+}
+
+.Ju {
+  color: #FC730A;
+}
+
+.Ma {
+  color: #FA0710;
+}
+
+.Mo {
+  color: #00B8EB;
+}
+
+.Ve {
+  color: #F700F7;
+}
+
+.Sa {
+  color: #043CD4;
+}
+
+.Me {
+  color: #007F00;
+}
+
+.Ra {
+  color: #766F94;
+}
+
+.Ke {
+  color: #642B2B;
+}
+
+.trading-helper-page {
+  width: 996px;
+  height: 100%;
+  // display: flex;
+  // flex-direction: column;
+  // justify-content: center;
+  margin: 0 auto;
+
+  .slider {
+    width: 100%;
+
+    input {
+      width: 100%;
+    }
+  }
+
+  .charts-data {
+    display: flex;
+    width: 100%;
+    height: 32px;
+    margin-top: 3px;
+    justify-content: space-between;
+    
+    input {
+      font-size: 12px;
+    }
+
+    div {
+      margin-right: 5px;
+    }
+
+    button {
+      font-size: 12px;
+    }
+  }
+
+  .charts-description {
+    width: 100%;
+    height: 347px;
+    font-size: 10px;
+    margin-top: 3px;
+    display: flex;
+
+    .self-periods {
+      width: 30%;
+      height: 100%;
+      margin-right: 3px;
+      max-height: 100%;
+      overflow: scroll;
+      background-color: white;
+    }
+
+    .description {
+      width: 70%;
+      height: 100%;
+    }
+
+    table {
+      max-width: 100%;
+    }
+  }
+
+  .charts-container {
+    width: 100%;
+    height: 500px;
+    display: block;
+    margin-top: 11px;
+
+    // .tv-lightweight-charts {
+    //   width: 100% !important;
+    //   height: 800px !important;
+
+    //   canvas {
+    //     width: 100% !important;
+    //     height: 100% !important;
+    //   }
+    // }
+
+    .natal-chart {
+      width: 330px;
+      height: 100%;
+      background-color: white;
+      display: inline-block;
+      margin-right: 3px;
+      // overflow: hidden;
+      position: relative;
+
+      &:last-child {
+        margin-right: 0;
+      }
+
+      .house {
+        width: 117px;
+        height: 117px;
+        transform: rotate(45deg);
+        position: absolute;
+        box-sizing: border-box;
+
+        .data {
+          width: 100%;
+          height: 100%;
+          transform: rotate(-45deg);
+          position: relative;
+
+          .sign {
+            position: absolute;
+            font-size: 10px;
+          }
+
+          .aspects {
+            display: flex;
+            position: absolute;
+            justify-content: center;
+
+            .aspect {
+              position: relative;
+              margin-right: 2px;
+              // margin-bottom: 4px;
+              font-size: 12px;
+              color: rgb(148, 163, 184);
+
+              &:last-child {
+                margin-right: 0;
+              }
+            }
+          }
+
+          .planets {
+            display: flex;
+            position: absolute;
+            justify-content: center;
+            margin-left: 8px;
+
+            .planet {
+              position: relative;
+              margin-right: 8px;
+              // margin-bottom: 4px;
+              font-size: 16px;
+
+              // &:last-child {
+              //   margin-right: 0;
+              // }
+
+              .retrograde {
+                position: absolute;
+                font-size: 8px;
+              }
+
+              .degree {
+                position: absolute;
+                font-size: 9px;
+                left: 0;
+                right: 0;
+                text-align: center;
+              }
+            }
+          }
+        }
+
+        &_1 {
+          top: 24px;
+          left: 165px - 58.335px;
+          border: 0.5px solid #ccc;
+
+          .sign {
+            left: 0;
+            right: 0;
+            bottom: -14px;
+            text-align: center;
+          }
+
+          .aspects {
+            flex-direction: row;
+            top: 22px;
+            left: 0;
+            right: 0;
+          }
+
+          .planets {
+            flex-direction: row;
+            top: 45px;
+            left: 0;
+            right: 0;
+
+            .degree {
+              bottom: -10px;
+            }
+
+            .retrograde {
+              top: 0px;
+            }
+          }
+        }
+
+        &_2 {
+          top: -58px;
+          left: 24px;
+          border-bottom: 0.5px solid #ccc;
+
+          .sign {
+            left: 0;
+            right: 0;
+            bottom: -14px;
+            text-align: center;
+          }
+
+          .aspects {
+            flex-direction: row;
+            bottom: 0px;
+            top: 0;
+          }
+
+          .planets {
+            flex-direction: row;
+            bottom: 32px;
+            left: 0;
+            right: 0;
+
+            .degree {
+              bottom: -10px;
+            }
+
+            .retrograde {
+              top: 0px;
+            }
+          }
+        }
+
+        &_3 {
+          top: 24px;
+          left: -58px;
+
+          .sign {
+            top: 0;
+            bottom: 0;
+            right: -14px;
+            display: inline-table;
+            margin: auto;
+          }
+
+          .aspects {
+            flex-direction: column;
+            right: 4px;
+            top: 0;
+            bottom: 0;
+          }
+
+          .planets {
+            flex-direction: column;
+            left: 55px;
+            top: 0;
+            bottom: 0;
+
+            .degree {
+              right: -36px !important;
+              bottom: 8px;
+            }
+
+            .retrograde {
+              bottom: 0px;
+              margin-left: 0.5px;
+            }
+          }
+        }
+
+        &_4 {
+          top: 165px - 58.335px;
+          left: 24px;
+          border-left: 0.5px solid #ccc;
+          border-bottom: 0.5px solid #ccc;
+
+          .sign {
+            top: 0;
+            bottom: 0;
+            right: -14px;
+            display: inline-table;
+            margin: auto;
+          }
+
+          .aspects {
+            flex-direction: column;
+            bottom: 30px;
+            left: 85px;
+            right: 0px;
+          }
+
+          .planets {
+            flex-direction: row;
+            top: 45px;
+            left: 0;
+            right: 0;
+
+            .degree {
+              bottom: -10px;
+            }
+
+            .retrograde {
+              top: 0px;
+            }
+          }
+        }
+
+        &_5 {
+          bottom: 24px;
+          left: -58px;
+
+          .sign {
+            top: 0;
+            bottom: 0;
+            right: -14px;
+            display: inline-table;
+            margin: auto;
+          }
+
+          .aspects {
+            flex-direction: column;
+            right: 4px;
+            top: 0;
+            bottom: 0;
+          }
+
+          .planets {
+            flex-direction: column;
+            left: 55px;
+            top: 0;
+            bottom: 0;
+
+            .degree {
+              right: -36px !important;
+              bottom: 8px;
+            }
+
+            .retrograde {
+              bottom: 0px;
+              margin-left: 0.5px;
+            }
+          }
+        }
+
+        &_6 {
+          bottom: -58px;
+          left: 24px;
+          border-left: 0.5px solid #ccc;
+
+          .sign {
+            left: 0;
+            right: 0;
+            top: -14px;
+            text-align: center;
+          }
+
+          .aspects {
+            flex-direction: row;
+            top: 6px;
+            left: 0;
+            right: 0;
+          }
+
+          .planets {
+            flex-direction: row;
+            top: 32px;
+            left: 0;
+            right: 0;
+
+            .degree {
+              top: -7px;
+            }
+
+            .retrograde {
+              bottom: -4px;
+            }
+          }
+        }
+
+        &_7 {
+          bottom: 24px;
+          left: 165px - 58.335px;
+          border: 0.5px solid #ccc;
+
+          .sign {
+            left: 0;
+            right: 0;
+            top: -14px;
+            text-align: center;
+          }
+
+          .aspects {
+            flex-direction: row;
+            bottom: 22px;
+            left: 0;
+            right: 0;
+          }
+
+          .planets {
+            flex-direction: row;
+            top: 45px;
+            left: 0;
+            right: 0;
+
+            .degree {
+              bottom: -7px;
+            }
+
+            .retrograde {
+              top: 0px;
+            }
+          }
+        }
+
+        &_8 {
+          bottom: -58px;
+          right: 24px;
+          border-top: 0.5px solid #ccc;
+
+          .sign {
+            left: 0;
+            right: 0;
+            top: -14px;
+            text-align: center;
+          }
+
+          .aspects {
+            flex-direction: row;
+            top: 6px;
+            left: 0;
+            right: 0;
+          }
+
+          .planets {
+            flex-direction: row;
+            top: 32px;
+            left: 0;
+            right: 0;
+
+            .degree {
+              top: -10px;
+            }
+
+            .retrograde {
+              bottom: -4px;
+            }
+          }
+        }
+
+        &_9 {
+          bottom: 24px;
+          right: -58px;
+
+          .sign {
+            top: 0;
+            bottom: 0;
+            left: -14px;
+            display: inline-table;
+            margin: auto;
+          }
+
+          .aspects {
+            flex-direction: column;
+            left: 4px;
+            top: 0;
+            bottom: 0;
+          }
+
+          .planets {
+            flex-direction: column;
+            right: 52px;
+            top: 0;
+            bottom: 0;
+
+            .degree {
+              left: -34px !important;
+              bottom: 8px;
+            }
+
+            .retrograde {
+              left: -6px;
+              bottom: 0px;
+            }
+          }
+        }
+
+        &_10 {
+          top: 165px - 58.335px;
+          right: 24px;
+          border-right: 0.5px solid #ccc;
+          border-top: 0.5px solid #ccc;
+
+          .sign {
+            top: 0;
+            bottom: 0;
+            left: -14px;
+            display: inline-table;
+            margin: auto;
+          }
+
+          .aspects {
+            flex-direction: column;
+            bottom: 30px;
+            right: 85px;
+          }
+
+          .planets {
+            flex-direction: row;
+            top: 45px;
+            left: 0;
+            right: 0;
+
+            .degree {
+              bottom: -10px;
+            }
+
+            .retrograde {
+              top: 0px;
+            }
+          }
+        }
+
+        &_11 {
+          top: 24px;
+          right: -58px;
+
+          .sign {
+            top: 0;
+            bottom: 0;
+            left: -14px;
+            display: inline-table;
+            margin: auto;
+          }
+
+          .aspects {
+            flex-direction: column;
+            bottom: 0px;
+            top: 0px;
+            // left: 0;
+            // right: 0;
+          }
+
+          .planets {
+            flex-direction: column;
+            right: 52px;
+            top: 0;
+            bottom: 0;
+
+            .degree {
+              left: -38px !important;
+              bottom: 8px;
+            }
+
+            .retrograde {
+              left: -6px;
+              bottom: 0px;
+            }
+          }
+        }
+
+        &_12 {
+          top: -58px;
+          right: 24px;
+          border-right: 0.5px solid #ccc;
+
+          .sign {
+            left: 0;
+            right: 0;
+            bottom: -14px;
+            text-align: center;
+          }
+
+          .aspects {
+            flex-direction: row;
+            bottom: 0px;
+            top: 0;
+          }
+
+          .planets {
+            flex-direction: row;
+            bottom: 32px;
+            left: 0;
+            right: 0;
+
+            .degree {
+              bottom: -10px;
+            }
+
+            .retrograde {
+              top: 0px;
+            }
+          }
+        }
+      }
+
+      .houses {
+        polygon {
+          fill: #FDFDFD;
+          stroke: #000;
+          stroke-width: 0.18;
+        }
+      }
+    }
+  }
+}

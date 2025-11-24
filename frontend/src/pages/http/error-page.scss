@@ -1,0 +1,23 @@
+.error-page {
+  .content {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 70px;
+  }
+
+  // <div
+  //       style={{
+  //         display: 'flex',
+  //         justifyContent: 'center',
+  //         alignItems: 'center',
+  //         height: window.innerHeight,
+  //       }}
+  //     >
+  //       <h1 style={{ fontSize: 70 }}>404</h1>
+  //     </div>
+}
